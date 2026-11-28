@@ -1,0 +1,773 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Best Coffee Shops for Studying in Iowa City | The Daily Pour</title>
+  <meta name="description" content="Discover fictional coffee shops for studying in Iowa City, including quiet study spots, laptop-friendly cafés, group study spaces, and coffee stops near campus.">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f7f1e8;
+      color: #332820;
+      line-height: 1.6;
+    }
+
+    .notice {
+      background-color: #332820;
+      color: #ffffff;
+      padding: 10px 20px;
+      text-align: center;
+      font-size: 0.82rem;
+    }
+
+    header {
+      background-color: #efe1cf;
+      padding: 24px 20px;
+      text-align: center;
+      border-bottom: 1px solid #d6c1aa;
+    }
+
+    .brand {
+      margin: 0;
+      font-size: 2.1rem;
+      letter-spacing: -1px;
+    }
+
+    .tagline {
+      margin: 3px 0 18px;
+      color: #765a45;
+      font-style: italic;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    nav a {
+      color: #332820;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 7px 12px;
+      border-radius: 20px;
+    }
+
+    nav a:hover {
+      background-color: #d9c2a8;
+    }
+
+    nav a.active {
+      background-color: #332820;
+      color: #ffffff;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 80px 25px 70px;
+      background-color: #f7f1e8;
+    }
+
+    .hero-content {
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 0.78rem;
+      font-weight: bold;
+      color: #765a45;
+    }
+
+    .hero h2 {
+      font-size: 3.7rem;
+      line-height: 1.05;
+      letter-spacing: -2px;
+      margin: 16px 0 22px;
+    }
+
+    .hero p {
+      max-width: 680px;
+      margin: auto;
+      font-size: 1.1rem;
+      color: #604d3f;
+    }
+
+    .quick-picks {
+      max-width: 1000px;
+      margin: 0 auto 20px;
+      padding: 0 25px 60px;
+    }
+
+    .quick-picks-inner {
+      background-color: #332820;
+      color: #ffffff;
+      border-radius: 18px;
+      padding: 32px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .quick-pick {
+      border-right: 1px solid #6d594a;
+      padding-right: 18px;
+    }
+
+    .quick-pick:last-child {
+      border-right: none;
+    }
+
+    .quick-pick span {
+      display: block;
+      color: #d9c4ae;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 5px;
+    }
+
+    .quick-pick strong {
+      font-size: 0.95rem;
+    }
+
+    .guide {
+      max-width: 1050px;
+      margin: auto;
+      padding: 20px 25px 80px;
+    }
+
+    .guide-heading {
+      margin-bottom: 35px;
+    }
+
+    .guide-heading h2 {
+      font-size: 2.4rem;
+      margin: 8px 0;
+    }
+
+    .shop-card {
+      background-color: #ffffff;
+      border: 1px solid #e0d1c1;
+      border-radius: 18px;
+      margin-bottom: 28px;
+      overflow: hidden;
+    }
+
+    .shop-top {
+      padding: 35px 38px 28px;
+    }
+
+    .shop-number {
+      color: #92735a;
+      font-size: 0.75rem;
+      font-weight: bold;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .shop-card h3 {
+      font-size: 2rem;
+      margin: 7px 0 2px;
+    }
+
+    .shop-line {
+      margin: 0 0 18px;
+      color: #765a45;
+      font-style: italic;
+      font-size: 1.05rem;
+    }
+
+    .shop-description {
+      max-width: 780px;
+      margin-bottom: 0;
+    }
+
+    .details {
+      background-color: #f0e5d7;
+      padding: 25px 38px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .detail-label {
+      display: block;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: #80634d;
+      font-size: 0.7rem;
+      font-weight: bold;
+      margin-bottom: 4px;
+    }
+
+    .detail-value {
+      font-weight: bold;
+    }
+
+    .ratings {
+      padding: 25px 38px 30px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+    }
+
+    .rating-title {
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    .rating-note {
+      color: #6d594b;
+      font-size: 0.92rem;
+      margin: 0;
+    }
+
+    .student-section {
+      background-color: #e9dac7;
+    }
+
+    .student-inner {
+      max-width: 1000px;
+      margin: auto;
+      padding: 70px 25px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 55px;
+      align-items: center;
+    }
+
+    .student-inner h2 {
+      font-size: 2.6rem;
+      line-height: 1.1;
+      margin: 10px 0 18px;
+    }
+
+    .student-checklist {
+      background-color: #f8f3ec;
+      padding: 28px;
+      border-radius: 16px;
+    }
+
+    .student-checklist p {
+      padding-bottom: 12px;
+      border-bottom: 1px solid #dfd0bf;
+    }
+
+    .student-checklist p:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .more-guides {
+      text-align: center;
+      padding: 75px 25px;
+    }
+
+    .more-guides h2 {
+      font-size: 2.3rem;
+      margin-bottom: 10px;
+    }
+
+    .guide-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 25px;
+    }
+
+    .button {
+      display: inline-block;
+      background-color: #332820;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 12px 20px;
+      border-radius: 30px;
+    }
+
+    .button.secondary {
+      background-color: #dfcbb3;
+      color: #332820;
+    }
+
+    footer {
+      background-color: #332820;
+      color: #ffffff;
+      text-align: center;
+      padding: 35px 20px;
+      font-size: 0.88rem;
+    }
+
+    footer a {
+      color: #f3dfc7;
+    }
+
+    @media (max-width: 800px) {
+      .hero h2 {
+        font-size: 2.8rem;
+      }
+
+      .quick-picks-inner {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .quick-pick {
+        border-right: none;
+      }
+
+      .details {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .student-inner {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 550px) {
+      .hero {
+        padding-top: 55px;
+      }
+
+      .hero h2 {
+        font-size: 2.35rem;
+      }
+
+      .quick-picks-inner,
+      .details,
+      .ratings {
+        grid-template-columns: 1fr;
+      }
+
+      .shop-top,
+      .details,
+      .ratings {
+        padding-left: 25px;
+        padding-right: 25px;
+      }
+
+      nav {
+        gap: 4px;
+      }
+
+      nav a {
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="notice">
+    This is a fictional website created for educational purposes as part of MKTG:4400 at the University of Iowa. It is not a real business.
+  </div>
+
+  <header>
+    <h1 class="brand">The Daily Pour</h1>
+    <p class="tagline">Your cup-by-cup guide to Iowa City.</p>
+
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="best-coffee-shops.html">Best Coffee Shops</a>
+      <a href="downtown-coffee-shops.html">Downtown Coffee</a>
+      <a href="open-late-coffee-shops.html">Open Late</a>
+      <a class="active" href="study-coffee-shops.html">Study Spots</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="hero-content">
+        <span class="eyebrow">The Student Study Guide</span>
+        <h2>Good coffee. Better study sessions.</h2>
+        <p>
+          Looking for the best coffee shops for studying in Iowa City?
+          Whether you're preparing for midterms, finishing a group project,
+          or simply looking for a change of scenery from the library,
+          finding the right environment can make all the difference.
+          Our fictional coffee guide helps students find a spot that
+          fits their study habits, schedule, and favorite coffee order.
+        </p>
+      </div>
+    </section>
+
+    <section class="quick-picks">
+      <div class="quick-picks-inner">
+
+        <div class="quick-pick">
+          <span>Long study sessions</span>
+          <strong>Prairie Moon Coffee Co.</strong>
+        </div>
+
+        <div class="quick-pick">
+          <span>Quiet solo work</span>
+          <strong>Juniper &amp; Oak</strong>
+        </div>
+
+        <div class="quick-pick">
+          <span>Casual group work</span>
+          <strong>Sunday Table Café</strong>
+        </div>
+
+        <div class="quick-pick">
+          <span>Before the library</span>
+          <strong>Little Window Espresso</strong>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="guide">
+
+      <div class="guide-heading">
+        <span class="eyebrow">Find your study corner</span>
+        <h2>Coffee shops for every kind of student.</h2>
+        <p>
+          Not every assignment requires the same atmosphere.
+          Some students work best in quiet spaces, while others enjoy
+          a little background conversation. These four fictional Iowa City
+          coffee shops offer different ways to fit coffee into your
+          academic routine.
+        </p>
+      </div>
+
+      <article class="shop-card">
+        <div class="shop-top">
+          <span class="shop-number">01 · Best for Long Study Sessions</span>
+          <h3>Prairie Moon Coffee Co.</h3>
+          <p class="shop-line">For the assignments that need more than one cup.</p>
+          <p class="shop-description">
+            Prairie Moon Coffee Co. is our fictional first choice for students
+            who need to settle in for a productive afternoon. Large tables
+            provide room to spread out textbooks, notebooks, and laptops,
+            while accessible outlets make longer study sessions more practical.
+            The moderate background noise creates an energetic atmosphere
+            without making the space feel overwhelming. Whether you're
+            reviewing lecture notes or working through a lengthy assignment,
+            Prairie Moon is imagined as a comfortable alternative to spending
+            another afternoon in the library.
+          </p>
+        </div>
+
+        <div class="details">
+          <div>
+            <span class="detail-label">Best for</span>
+            <span class="detail-value">Long study sessions</span>
+          </div>
+          <div>
+            <span class="detail-label">What to order</span>
+            <span class="detail-value">Honey Cinnamon Cold Brew</span>
+          </div>
+          <div>
+            <span class="detail-label">Fictional location</span>
+            <span class="detail-value">Between campus &amp; downtown</span>
+          </div>
+          <div>
+            <span class="detail-label">Study factor</span>
+            <span class="detail-value">Excellent</span>
+          </div>
+          <div>
+            <span class="detail-label">Noise level</span>
+            <span class="detail-value">Moderate</span>
+          </div>
+          <div>
+            <span class="detail-label">Fictional hours</span>
+            <span class="detail-value">6:30 AM – 9 PM</span>
+          </div>
+        </div>
+
+        <div class="ratings">
+          <div>
+            <div class="rating-title">Study tip</div>
+            <p class="rating-note">
+              Bring your charger and set a few specific goals before
+              opening your laptop. Take short breaks between assignments.
+            </p>
+          </div>
+          <div>
+            <div class="rating-title">Ideal assignment</div>
+            <p class="rating-note">
+              Exam preparation, research projects, online homework,
+              and longer writing assignments.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <article class="shop-card">
+        <div class="shop-top">
+          <span class="shop-number">02 · Best for Quiet Solo Work</span>
+          <h3>Juniper &amp; Oak Coffee House</h3>
+          <p class="shop-line">A quieter corner for a clearer mind.</p>
+          <p class="shop-description">
+            Juniper &amp; Oak offers a fictional setting for students who prefer
+            a calmer approach to studying. Natural light, warm wood interiors,
+            and soft background music make this café especially appealing
+            for reading, writing, and organizing notes. Its relaxed atmosphere
+            is ideal for students who find busy environments distracting.
+            Stop in during a morning study session or use the time between
+            classes to complete smaller assignments. The comfortable setting
+            makes independent work feel a little less like another obligation
+            on your schedule.
+          </p>
+        </div>
+
+        <div class="details">
+          <div>
+            <span class="detail-label">Best for</span>
+            <span class="detail-value">Reading &amp; independent work</span>
+          </div>
+          <div>
+            <span class="detail-label">What to order</span>
+            <span class="detail-value">Brown Sugar Oat Latte</span>
+          </div>
+          <div>
+            <span class="detail-label">Fictional location</span>
+            <span class="detail-value">Near downtown &amp; campus</span>
+          </div>
+          <div>
+            <span class="detail-label">Study factor</span>
+            <span class="detail-value">Very good</span>
+          </div>
+          <div>
+            <span class="detail-label">Noise level</span>
+            <span class="detail-value">Low to moderate</span>
+          </div>
+          <div>
+            <span class="detail-label">Fictional hours</span>
+            <span class="detail-value">7 AM – 8 PM</span>
+          </div>
+        </div>
+
+        <div class="ratings">
+          <div>
+            <div class="rating-title">Study tip</div>
+            <p class="rating-note">
+              Put your phone away and use the quieter atmosphere
+              to focus on assignments that require concentration.
+            </p>
+          </div>
+          <div>
+            <div class="rating-title">Ideal assignment</div>
+            <p class="rating-note">
+              Reading chapters, writing essays, reviewing flashcards,
+              and planning your upcoming week.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <article class="shop-card">
+        <div class="shop-top">
+          <span class="shop-number">03 · Best for Casual Group Work</span>
+          <h3>Sunday Table Café</h3>
+          <p class="shop-line">A shared table and a shared to-do list.</p>
+          <p class="shop-description">
+            Sometimes studying is easier with a friend. Sunday Table Café
+            is imagined as a social, comfortable coffee shop where students
+            can meet to discuss class material or brainstorm ideas for
+            upcoming presentations. Its conversational atmosphere makes it
+            better suited for collaborative work than silent exam preparation.
+            Grab a coffee, divide up responsibilities, and use the relaxed
+            setting to make group assignments feel more manageable.
+            It is also a nice fictional option for catching up with classmates
+            after completing a project together.
+          </p>
+        </div>
+
+        <div class="details">
+          <div>
+            <span class="detail-label">Best for</span>
+            <span class="detail-value">Casual group projects</span>
+          </div>
+          <div>
+            <span class="detail-label">What to order</span>
+            <span class="detail-value">Vanilla Cardamom Latte</span>
+          </div>
+          <div>
+            <span class="detail-label">Fictional location</span>
+            <span class="detail-value">Near the downtown core</span>
+          </div>
+          <div>
+            <span class="detail-label">Study factor</span>
+            <span class="detail-value">Fair</span>
+          </div>
+          <div>
+            <span class="detail-label">Noise level</span>
+            <span class="detail-value">Social</span>
+          </div>
+          <div>
+            <span class="detail-label">Fictional hours</span>
+            <span class="detail-value">7:30 AM – 7 PM</span>
+          </div>
+        </div>
+
+        <div class="ratings">
+          <div>
+            <div class="rating-title">Study tip</div>
+            <p class="rating-note">
+              Create a short agenda before meeting your group so
+              everyone knows what needs to be accomplished.
+            </p>
+          </div>
+          <div>
+            <div class="rating-title">Ideal assignment</div>
+            <p class="rating-note">
+              Presentation planning, brainstorming, peer reviews,
+              and collaborative class discussions.
+            </p>
+          </div>
+        </div>
+      </article>
+
+      <article class="shop-card">
+        <div class="shop-top">
+          <span class="shop-number">04 · Best Before the Library</span>
+          <h3>Little Window Espresso</h3>
+          <p class="shop-line">Fuel up before you settle in.</p>
+          <p class="shop-description">
+            Not every coffee shop needs to be your study destination.
+            Little Window Espresso is our fictional recommendation for
+            students who prefer working in the library or another campus
+            study space but still want a good coffee beforehand.
+            Its counter-style service and focused menu are designed for
+            quick visits. Stop by before an early lecture, pick up a drink
+            between classes, or grab something on your way to an afternoon
+            study session. For students with packed schedules, convenience
+            can be just as valuable as comfortable café seating.
+          </p>
+        </div>
+
+        <div class="details">
+          <div>
+            <span class="detail-label">Best for</span>
+            <span class="detail-value">Coffee before studying</span>
+          </div>
+          <div>
+            <span class="detail-label">What to order</span>
+            <span class="detail-value">Maple Shaken Espresso</span>
+          </div>
+          <div>
+            <span class="detail-label">Fictional location</span>
+            <span class="detail-value">A short walk from campus</span>
+          </div>
+          <div>
+            <span class="detail-label">Study factor</span>
+            <span class="detail-value">Low</span>
+          </div>
+          <div>
+            <span class="detail-label">Noise level</span>
+            <span class="detail-value">Lively</span>
+          </div>
+          <div>
+            <span class="detail-label">Fictional hours</span>
+            <span class="detail-value">6 AM – 6 PM</span>
+          </div>
+        </div>
+
+        <div class="ratings">
+          <div>
+            <div class="rating-title">Study tip</div>
+            <p class="rating-note">
+              Plan your coffee stop before heading to your preferred
+              campus study location to avoid unnecessary interruptions.
+            </p>
+          </div>
+          <div>
+            <div class="rating-title">Ideal assignment</div>
+            <p class="rating-note">
+              Library research, campus study sessions, and homework
+              completed between scheduled classes.
+            </p>
+          </div>
+        </div>
+      </article>
+
+    </section>
+
+    <section class="student-section">
+      <div class="student-inner">
+
+        <div>
+          <span class="eyebrow">Make studying work for you</span>
+          <h2>What makes a great coffee shop for studying?</h2>
+          <p>
+            Choosing a study spot involves more than finding your favorite
+            latte. Consider how long you plan to stay, whether you need
+            access to an outlet, and how much background noise helps you
+            concentrate. Students should also consider their budget and
+            the distance between the coffee shop and their next class.
+          </p>
+          <p>
+            Remember to be respectful of the café environment. Purchase
+            something if you plan to stay, keep your belongings organized,
+            and avoid occupying more space than you need during busy hours.
+            A little preparation can make your coffee shop study session
+            more enjoyable and productive.
+          </p>
+        </div>
+
+        <div class="student-checklist">
+          <p><strong>🔌 Accessible outlets</strong><br>Keep your laptop charged during longer assignments.</p>
+          <p><strong>📚 Comfortable seating</strong><br>Look for enough table space for your study materials.</p>
+          <p><strong>🎧 The right noise level</strong><br>Choose an atmosphere that matches your concentration needs.</p>
+          <p><strong>☕ A student-friendly budget</strong><br>Plan your coffee purchases around your weekly spending.</p>
+          <p><strong>📍 Convenient location</strong><br>Find a spot that fits naturally into your class schedule.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="more-guides">
+      <span class="eyebrow">Beyond the study session</span>
+      <h2>There's a coffee spot for every part of your day.</h2>
+      <p>
+        Finished studying? Explore more fictional Iowa City coffee
+        recommendations for downtown visits, late nights, and slow mornings.
+      </p>
+
+      <div class="guide-links">
+        <a class="button" href="best-coffee-shops.html">Explore Best Coffee Shops →</a>
+        <a class="button secondary" href="downtown-coffee-shops.html">Explore Downtown Coffee →</a>
+        <a class="button secondary" href="open-late-coffee-shops.html">Find Coffee Open Late →</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>
+      This is a fictional website created for educational purposes as part of MKTG:4400 at the University of Iowa. It is not a real business.
+    </p>
+
+    <p>
+      <a href="index.html">Home</a> |
+      <a href="best-coffee-shops.html">Best Coffee Shops</a> |
+      <a href="downtown-coffee-shops.html">Downtown Coffee</a> |
+      <a href="open-late-coffee-shops.html">Open Late</a> |
+      <a href="study-coffee-shops.html">Study Spots</a>
+    </p>
+  </footer>
+
+</body>
+</html>
